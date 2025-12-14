@@ -87,7 +87,8 @@ Okan Istanbul University — Istanbul, Turkey
 - Mobile Application Developer
 - Full-Stack Developer (Flutter + Backend)
 
-Open to remote opportunities and internships 
+Open to remote and on-site opportunities, including internships.
+
 
 ---
 
